@@ -1,1 +1,5 @@
-console.log("Die Vuurplek: JavaScript is running");
+import loadHome from "./home.js";
+
+const content = document.querySelector("#content");
+
+loadHome(content);
