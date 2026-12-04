@@ -2,6 +2,8 @@
 
 The Restaurant Page project from [The Odin Project](https://www.theodinproject.com/lessons/node-path-javascript-restaurant-page), JavaScript course. A three tab site for Die Vuurplek, a made-up wood fire restaurant in the Karoo.
 
+![The restaurant page](docs/screenshot.jpg)
+
 **Live:** https://gtdae.github.io/restaurant-page/
 
 ## The point of the project
